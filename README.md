@@ -1,11 +1,11 @@
 <<<<<<< HEAD
-# DesiCaption - Indian English Image Caption Generator
+# DesiCaption -   Image Caption Generator
 
 An AI-powered image caption generator that creates engaging, Indian-English social media captions for your photos. This project uses a pre-trained InceptionV3 model for image recognition and generates culturally relevant captions with a desi twist!
 
 ## Features
 
-- 🎭 Generate Indian English/Hinglish captions for your images
+- 🎭 Generate  English/Hinglish captions for your images
 - 📱 Clean and responsive web interface
 - 🖼️ Drag and drop image upload
 - 📋 One-click copy captions to clipboard
